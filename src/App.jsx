@@ -9,7 +9,7 @@ import Product from './pages/Product'
 import Cart from './pages/Cart'
 import Login from './pages/Login'
 import PlaceOrder from './pages/PlaceOrder'
-
+import Orders from './pages/Orders'
 import Navbar from './components/Navbar'
 
 const App = () => {
@@ -26,6 +26,7 @@ const App = () => {
         <Route path='/cart' element={<Cart />} />
         <Route path='/login' element={<Login />} />
         <Route path='/placeOrder' element={<PlaceOrder />} />
+        <Route path='/orders' element={<Orders />} />
       </Routes>
     </div>
   )
